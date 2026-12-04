@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1084275116461",
+    "project_id": "servidortemp-5a76b",
+    "storage_bucket": "servidortemp-5a76b.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1084275116461:android:ba3c3dcbe03bc67dddf924",
+        "android_client_info": {
+          "package_name": "Proyecto_T.A"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCiEMZgasA24v-6-Lc0OdVlql1YyegtSnA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
